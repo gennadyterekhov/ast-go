@@ -9,6 +9,7 @@ import (
 	"io/fs"
 	"os"
 	"path/filepath"
+	"slices"
 )
 
 func parseFile(path string) (*ast.File, error) {
@@ -16,8 +17,14 @@ func parseFile(path string) (*ast.File, error) {
 }
 
 func run(args []string) error {
-	if len(args) != 1 {
-		return fmt.Errorf("usage: ast-go FILE|DIR")
+	const vendorFlag = "--include-vendor"
+	flagIndex := slices.Index(args, vendorFlag)
+	includeVendor := flagIndex >= 0
+	if includeVendor {
+		args = slices.Delete(args, flagIndex, flagIndex+1)
+	}
+	if len(args) != 1 || args[0] == vendorFlag {
+		return fmt.Errorf("usage: ast-go [--include-vendor] FILE|DIR")
 	}
 
 	path := args[0]
@@ -39,6 +46,9 @@ func run(args []string) error {
 	err = fs.WalkDir(os.DirFS(path), ".", func(name string, entry fs.DirEntry, err error) error {
 		if err != nil {
 			return err
+		}
+		if !includeVendor && entry.IsDir() && entry.Name() == "vendor" {
+			return fs.SkipDir
 		}
 		if !entry.Type().IsRegular() || filepath.Ext(name) != ".go" {
 			return nil
