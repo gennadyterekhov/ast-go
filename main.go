@@ -17,6 +17,21 @@ func parseFile(path string) (*ast.File, error) {
 }
 
 func run(args []string) error {
+	if slices.Equal(args, []string{"--files-from-stdin"}) {
+		var files []string
+		if err := json.NewDecoder(os.Stdin).Decode(&files); err != nil {
+			return err
+		}
+		trees := make(map[string]*ast.File, len(files))
+		for _, file := range files {
+			tree, err := parseFile(filepath.FromSlash(file))
+			if err != nil {
+				return err
+			}
+			trees[file] = tree
+		}
+		return json.NewEncoder(os.Stdout).Encode(trees)
+	}
 	const vendorFlag = "--include-vendor"
 	flagIndex := slices.Index(args, vendorFlag)
 	includeVendor := flagIndex >= 0
