@@ -12,25 +12,49 @@ import (
 	"slices"
 )
 
-func parseFile(path string) (*ast.File, error) {
-	return parser.ParseFile(token.NewFileSet(), path, nil, parser.ParseComments|parser.SkipObjectResolution)
+func parseFile(fset *token.FileSet, path string) (*ast.File, error) {
+	return parser.ParseFile(fset, path, nil, parser.ParseComments|parser.SkipObjectResolution)
 }
 
 func run(args []string) error {
-	if slices.Equal(args, []string{"--files-from-stdin"}) {
+	if len(args) == 1 && (args[0] == "--files-from-stdin" || args[0] == "--project-files") {
 		var files []string
 		if err := json.NewDecoder(os.Stdin).Decode(&files); err != nil {
 			return err
 		}
 		trees := make(map[string]*ast.File, len(files))
+		problems := make(map[string][]string)
+		lines := make(map[string]map[token.Pos]int)
 		for _, file := range files {
-			tree, err := parseFile(filepath.FromSlash(file))
+			fset := token.NewFileSet()
+			filename := filepath.FromSlash(file)
+			if args[0] == "--project-files" {
+				if absolute, err := filepath.Abs(filename); err == nil {
+					filename = absolute
+				}
+			}
+			tree, err := parseFile(fset, filename)
 			if err != nil {
-				return err
+				if args[0] != "--project-files" {
+					return err
+				}
+				problems[file] = []string{err.Error()}
+				continue
 			}
 			trees[file] = tree
+			if args[0] == "--project-files" && len(tree.Imports) > 0 {
+				lineByPosition := make(map[token.Pos]int, len(tree.Imports))
+				for _, spec := range tree.Imports {
+					lineByPosition[spec.Pos()] = fset.PositionFor(spec.Pos(), false).Line
+				}
+				lines[file] = lineByPosition
+			}
 		}
-		return json.NewEncoder(os.Stdout).Encode(trees)
+		encoder := json.NewEncoder(os.Stdout)
+		if args[0] == "--project-files" {
+			return encoder.Encode(map[string]any{"trees": trees, "errors": problems, "lines": lines})
+		}
+		return encoder.Encode(trees)
 	}
 	const vendorFlag = "--include-vendor"
 	flagIndex := slices.Index(args, vendorFlag)
@@ -50,7 +74,7 @@ func run(args []string) error {
 
 	encoder := json.NewEncoder(os.Stdout)
 	if !info.IsDir() {
-		tree, err := parseFile(path)
+		tree, err := parseFile(token.NewFileSet(), path)
 		if err != nil {
 			return err
 		}
@@ -68,7 +92,7 @@ func run(args []string) error {
 		if !entry.Type().IsRegular() || filepath.Ext(name) != ".go" {
 			return nil
 		}
-		tree, err := parseFile(filepath.Join(path, filepath.FromSlash(name)))
+		tree, err := parseFile(token.NewFileSet(), filepath.Join(path, filepath.FromSlash(name)))
 		if err != nil {
 			return err
 		}
