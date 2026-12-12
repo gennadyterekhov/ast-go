@@ -1,0 +1,3114 @@
+{
+    "cmd/main.go": {
+        "Doc": null,
+        "Package": 1,
+        "Name": {
+            "NamePos": 9,
+            "Name": "main",
+            "Obj": null
+        },
+        "Decls": [
+            {
+                "Doc": null,
+                "TokPos": 15,
+                "Tok": 75,
+                "Lparen": 22,
+                "Specs": [
+                    {
+                        "Doc": null,
+                        "Name": null,
+                        "Path": {
+                            "ValuePos": 25,
+                            "Kind": 9,
+                            "Value": "\"encoding/json\""
+                        },
+                        "Comment": null,
+                        "EndPos": 0
+                    },
+                    {
+                        "Doc": null,
+                        "Name": null,
+                        "Path": {
+                            "ValuePos": 42,
+                            "Kind": 9,
+                            "Value": "\"fmt\""
+                        },
+                        "Comment": null,
+                        "EndPos": 0
+                    },
+                    {
+                        "Doc": null,
+                        "Name": null,
+                        "Path": {
+                            "ValuePos": 49,
+                            "Kind": 9,
+                            "Value": "\"go/ast\""
+                        },
+                        "Comment": null,
+                        "EndPos": 0
+                    },
+                    {
+                        "Doc": null,
+                        "Name": null,
+                        "Path": {
+                            "ValuePos": 59,
+                            "Kind": 9,
+                            "Value": "\"go/parser\""
+                        },
+                        "Comment": null,
+                        "EndPos": 0
+                    },
+                    {
+                        "Doc": null,
+                        "Name": null,
+                        "Path": {
+                            "ValuePos": 72,
+                            "Kind": 9,
+                            "Value": "\"go/token\""
+                        },
+                        "Comment": null,
+                        "EndPos": 0
+                    },
+                    {
+                        "Doc": null,
+                        "Name": null,
+                        "Path": {
+                            "ValuePos": 84,
+                            "Kind": 9,
+                            "Value": "\"io/fs\""
+                        },
+                        "Comment": null,
+                        "EndPos": 0
+                    },
+                    {
+                        "Doc": null,
+                        "Name": null,
+                        "Path": {
+                            "ValuePos": 93,
+                            "Kind": 9,
+                            "Value": "\"os\""
+                        },
+                        "Comment": null,
+                        "EndPos": 0
+                    },
+                    {
+                        "Doc": null,
+                        "Name": null,
+                        "Path": {
+                            "ValuePos": 99,
+                            "Kind": 9,
+                            "Value": "\"path/filepath\""
+                        },
+                        "Comment": null,
+                        "EndPos": 0
+                    },
+                    {
+                        "Doc": null,
+                        "Name": null,
+                        "Path": {
+                            "ValuePos": 116,
+                            "Kind": 9,
+                            "Value": "\"slices\""
+                        },
+                        "Comment": null,
+                        "EndPos": 0
+                    }
+                ],
+                "Rparen": 125
+            },
+            {
+                "Doc": null,
+                "Recv": null,
+                "Name": {
+                    "NamePos": 133,
+                    "Name": "parseFile",
+                    "Obj": null
+                },
+                "Type": {
+                    "Func": 128,
+                    "TypeParams": null,
+                    "Params": {
+                        "Opening": 142,
+                        "List": [
+                            {
+                                "Doc": null,
+                                "Names": [
+                                    {
+                                        "NamePos": 143,
+                                        "Name": "fset",
+                                        "Obj": null
+                                    }
+                                ],
+                                "Type": {
+                                    "Star": 148,
+                                    "X": {
+                                        "X": {
+                                            "NamePos": 149,
+                                            "Name": "token",
+                                            "Obj": null
+                                        },
+                                        "Sel": {
+                                            "NamePos": 155,
+                                            "Name": "FileSet",
+                                            "Obj": null
+                                        }
+                                    }
+                                },
+                                "Tag": null,
+                                "Comment": null
+                            },
+                            {
+                                "Doc": null,
+                                "Names": [
+                                    {
+                                        "NamePos": 164,
+                                        "Name": "path",
+                                        "Obj": null
+                                    }
+                                ],
+                                "Type": {
+                                    "NamePos": 169,
+                                    "Name": "string",
+                                    "Obj": null
+                                },
+                                "Tag": null,
+                                "Comment": null
+                            }
+                        ],
+                        "Closing": 175
+                    },
+                    "Results": {
+                        "Opening": 177,
+                        "List": [
+                            {
+                                "Doc": null,
+                                "Names": null,
+                                "Type": {
+                                    "Star": 178,
+                                    "X": {
+                                        "X": {
+                                            "NamePos": 179,
+                                            "Name": "ast",
+                                            "Obj": null
+                                        },
+                                        "Sel": {
+                                            "NamePos": 183,
+                                            "Name": "File",
+                                            "Obj": null
+                                        }
+                                    }
+                                },
+                                "Tag": null,
+                                "Comment": null
+                            },
+                            {
+                                "Doc": null,
+                                "Names": null,
+                                "Type": {
+                                    "NamePos": 189,
+                                    "Name": "error",
+                                    "Obj": null
+                                },
+                                "Tag": null,
+                                "Comment": null
+                            }
+                        ],
+                        "Closing": 194
+                    }
+                },
+                "Body": {
+                    "Lbrace": 196,
+                    "List": [
+                        {
+                            "Return": 199,
+                            "Results": [
+                                {
+                                    "Fun": {
+                                        "X": {
+                                            "NamePos": 206,
+                                            "Name": "parser",
+                                            "Obj": null
+                                        },
+                                        "Sel": {
+                                            "NamePos": 213,
+                                            "Name": "ParseFile",
+                                            "Obj": null
+                                        }
+                                    },
+                                    "Lparen": 222,
+                                    "Args": [
+                                        {
+                                            "NamePos": 223,
+                                            "Name": "fset",
+                                            "Obj": null
+                                        },
+                                        {
+                                            "NamePos": 229,
+                                            "Name": "path",
+                                            "Obj": null
+                                        },
+                                        {
+                                            "NamePos": 235,
+                                            "Name": "nil",
+                                            "Obj": null
+                                        },
+                                        {
+                                            "X": {
+                                                "X": {
+                                                    "NamePos": 240,
+                                                    "Name": "parser",
+                                                    "Obj": null
+                                                },
+                                                "Sel": {
+                                                    "NamePos": 247,
+                                                    "Name": "ParseComments",
+                                                    "Obj": null
+                                                }
+                                            },
+                                            "OpPos": 260,
+                                            "Op": 18,
+                                            "Y": {
+                                                "X": {
+                                                    "NamePos": 261,
+                                                    "Name": "parser",
+                                                    "Obj": null
+                                                },
+                                                "Sel": {
+                                                    "NamePos": 268,
+                                                    "Name": "SkipObjectResolution",
+                                                    "Obj": null
+                                                }
+                                            }
+                                        }
+                                    ],
+                                    "Ellipsis": 0,
+                                    "Rparen": 288
+                                }
+                            ]
+                        }
+                    ],
+                    "Rbrace": 290
+                }
+            },
+            {
+                "Doc": null,
+                "Recv": null,
+                "Name": {
+                    "NamePos": 298,
+                    "Name": "run",
+                    "Obj": null
+                },
+                "Type": {
+                    "Func": 293,
+                    "TypeParams": null,
+                    "Params": {
+                        "Opening": 301,
+                        "List": [
+                            {
+                                "Doc": null,
+                                "Names": [
+                                    {
+                                        "NamePos": 302,
+                                        "Name": "args",
+                                        "Obj": null
+                                    }
+                                ],
+                                "Type": {
+                                    "Lbrack": 307,
+                                    "Len": null,
+                                    "Elt": {
+                                        "NamePos": 309,
+                                        "Name": "string",
+                                        "Obj": null
+                                    }
+                                },
+                                "Tag": null,
+                                "Comment": null
+                            }
+                        ],
+                        "Closing": 315
+                    },
+                    "Results": {
+                        "Opening": 0,
+                        "List": [
+                            {
+                                "Doc": null,
+                                "Names": null,
+                                "Type": {
+                                    "NamePos": 317,
+                                    "Name": "error",
+                                    "Obj": null
+                                },
+                                "Tag": null,
+                                "Comment": null
+                            }
+                        ],
+                        "Closing": 0
+                    }
+                },
+                "Body": {
+                    "Lbrace": 323,
+                    "List": [
+                        {
+                            "If": 326,
+                            "Init": null,
+                            "Cond": {
+                                "X": {
+                                    "X": {
+                                        "Fun": {
+                                            "NamePos": 329,
+                                            "Name": "len",
+                                            "Obj": null
+                                        },
+                                        "Lparen": 332,
+                                        "Args": [
+                                            {
+                                                "NamePos": 333,
+                                                "Name": "args",
+                                                "Obj": null
+                                            }
+                                        ],
+                                        "Ellipsis": 0,
+                                        "Rparen": 337
+                                    },
+                                    "OpPos": 339,
+                                    "Op": 39,
+                                    "Y": {
+                                        "ValuePos": 342,
+                                        "Kind": 5,
+                                        "Value": "1"
+                                    }
+                                },
+                                "OpPos": 344,
+                                "Op": 34,
+                                "Y": {
+                                    "Lparen": 347,
+                                    "X": {
+                                        "X": {
+                                            "X": {
+                                                "X": {
+                                                    "NamePos": 348,
+                                                    "Name": "args",
+                                                    "Obj": null
+                                                },
+                                                "Lbrack": 352,
+                                                "Index": {
+                                                    "ValuePos": 353,
+                                                    "Kind": 5,
+                                                    "Value": "0"
+                                                },
+                                                "Rbrack": 354
+                                            },
+                                            "OpPos": 356,
+                                            "Op": 39,
+                                            "Y": {
+                                                "ValuePos": 359,
+                                                "Kind": 9,
+                                                "Value": "\"--files-from-stdin\""
+                                            }
+                                        },
+                                        "OpPos": 380,
+                                        "Op": 35,
+                                        "Y": {
+                                            "X": {
+                                                "X": {
+                                                    "NamePos": 383,
+                                                    "Name": "args",
+                                                    "Obj": null
+                                                },
+                                                "Lbrack": 387,
+                                                "Index": {
+                                                    "ValuePos": 388,
+                                                    "Kind": 5,
+                                                    "Value": "0"
+                                                },
+                                                "Rbrack": 389
+                                            },
+                                            "OpPos": 391,
+                                            "Op": 39,
+                                            "Y": {
+                                                "ValuePos": 394,
+                                                "Kind": 9,
+                                                "Value": "\"--project-files\""
+                                            }
+                                        }
+                                    },
+                                    "Rparen": 411
+                                }
+                            },
+                            "Body": {
+                                "Lbrace": 413,
+                                "List": [
+                                    {
+                                        "Decl": {
+                                            "Doc": null,
+                                            "TokPos": 417,
+                                            "Tok": 85,
+                                            "Lparen": 0,
+                                            "Specs": [
+                                                {
+                                                    "Doc": null,
+                                                    "Names": [
+                                                        {
+                                                            "NamePos": 421,
+                                                            "Name": "files",
+                                                            "Obj": null
+                                                        }
+                                                    ],
+                                                    "Type": {
+                                                        "Lbrack": 427,
+                                                        "Len": null,
+                                                        "Elt": {
+                                                            "NamePos": 429,
+                                                            "Name": "string",
+                                                            "Obj": null
+                                                        }
+                                                    },
+                                                    "Values": null,
+                                                    "Comment": null
+                                                }
+                                            ],
+                                            "Rparen": 0
+                                        }
+                                    },
+                                    {
+                                        "If": 438,
+                                        "Init": {
+                                            "Lhs": [
+                                                {
+                                                    "NamePos": 441,
+                                                    "Name": "err",
+                                                    "Obj": null
+                                                }
+                                            ],
+                                            "TokPos": 445,
+                                            "Tok": 47,
+                                            "Rhs": [
+                                                {
+                                                    "Fun": {
+                                                        "X": {
+                                                            "Fun": {
+                                                                "X": {
+                                                                    "NamePos": 448,
+                                                                    "Name": "json",
+                                                                    "Obj": null
+                                                                },
+                                                                "Sel": {
+                                                                    "NamePos": 453,
+                                                                    "Name": "NewDecoder",
+                                                                    "Obj": null
+                                                                }
+                                                            },
+                                                            "Lparen": 463,
+                                                            "Args": [
+                                                                {
+                                                                    "X": {
+                                                                        "NamePos": 464,
+                                                                        "Name": "os",
+                                                                        "Obj": null
+                                                                    },
+                                                                    "Sel": {
+                                                                        "NamePos": 467,
+                                                                        "Name": "Stdin",
+                                                                        "Obj": null
+                                                                    }
+                                                                }
+                                                            ],
+                                                            "Ellipsis": 0,
+                                                            "Rparen": 472
+                                                        },
+                                                        "Sel": {
+                                                            "NamePos": 474,
+                                                            "Name": "Decode",
+                                                            "Obj": null
+                                                        }
+                                                    },
+                                                    "Lparen": 480,
+                                                    "Args": [
+                                                        {
+                                                            "OpPos": 481,
+                                                            "Op": 17,
+                                                            "X": {
+                                                                "NamePos": 482,
+                                                                "Name": "files",
+                                                                "Obj": null
+                                                            }
+                                                        }
+                                                    ],
+                                                    "Ellipsis": 0,
+                                                    "Rparen": 487
+                                                }
+                                            ]
+                                        },
+                                        "Cond": {
+                                            "X": {
+                                                "NamePos": 490,
+                                                "Name": "err",
+                                                "Obj": null
+                                            },
+                                            "OpPos": 494,
+                                            "Op": 44,
+                                            "Y": {
+                                                "NamePos": 497,
+                                                "Name": "nil",
+                                                "Obj": null
+                                            }
+                                        },
+                                        "Body": {
+                                            "Lbrace": 501,
+                                            "List": [
+                                                {
+                                                    "Return": 506,
+                                                    "Results": [
+                                                        {
+                                                            "NamePos": 513,
+                                                            "Name": "err",
+                                                            "Obj": null
+                                                        }
+                                                    ]
+                                                }
+                                            ],
+                                            "Rbrace": 519
+                                        },
+                                        "Else": null
+                                    },
+                                    {
+                                        "Lhs": [
+                                            {
+                                                "NamePos": 523,
+                                                "Name": "trees",
+                                                "Obj": null
+                                            }
+                                        ],
+                                        "TokPos": 529,
+                                        "Tok": 47,
+                                        "Rhs": [
+                                            {
+                                                "Fun": {
+                                                    "NamePos": 532,
+                                                    "Name": "make",
+                                                    "Obj": null
+                                                },
+                                                "Lparen": 536,
+                                                "Args": [
+                                                    {
+                                                        "Map": 537,
+                                                        "Key": {
+                                                            "NamePos": 541,
+                                                            "Name": "string",
+                                                            "Obj": null
+                                                        },
+                                                        "Value": {
+                                                            "Star": 548,
+                                                            "X": {
+                                                                "X": {
+                                                                    "NamePos": 549,
+                                                                    "Name": "ast",
+                                                                    "Obj": null
+                                                                },
+                                                                "Sel": {
+                                                                    "NamePos": 553,
+                                                                    "Name": "File",
+                                                                    "Obj": null
+                                                                }
+                                                            }
+                                                        }
+                                                    },
+                                                    {
+                                                        "Fun": {
+                                                            "NamePos": 559,
+                                                            "Name": "len",
+                                                            "Obj": null
+                                                        },
+                                                        "Lparen": 562,
+                                                        "Args": [
+                                                            {
+                                                                "NamePos": 563,
+                                                                "Name": "files",
+                                                                "Obj": null
+                                                            }
+                                                        ],
+                                                        "Ellipsis": 0,
+                                                        "Rparen": 568
+                                                    }
+                                                ],
+                                                "Ellipsis": 0,
+                                                "Rparen": 569
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "Lhs": [
+                                            {
+                                                "NamePos": 573,
+                                                "Name": "problems",
+                                                "Obj": null
+                                            }
+                                        ],
+                                        "TokPos": 582,
+                                        "Tok": 47,
+                                        "Rhs": [
+                                            {
+                                                "Fun": {
+                                                    "NamePos": 585,
+                                                    "Name": "make",
+                                                    "Obj": null
+                                                },
+                                                "Lparen": 589,
+                                                "Args": [
+                                                    {
+                                                        "Map": 590,
+                                                        "Key": {
+                                                            "NamePos": 594,
+                                                            "Name": "string",
+                                                            "Obj": null
+                                                        },
+                                                        "Value": {
+                                                            "Lbrack": 601,
+                                                            "Len": null,
+                                                            "Elt": {
+                                                                "NamePos": 603,
+                                                                "Name": "string",
+                                                                "Obj": null
+                                                            }
+                                                        }
+                                                    }
+                                                ],
+                                                "Ellipsis": 0,
+                                                "Rparen": 609
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "Lhs": [
+                                            {
+                                                "NamePos": 613,
+                                                "Name": "lines",
+                                                "Obj": null
+                                            }
+                                        ],
+                                        "TokPos": 619,
+                                        "Tok": 47,
+                                        "Rhs": [
+                                            {
+                                                "Fun": {
+                                                    "NamePos": 622,
+                                                    "Name": "make",
+                                                    "Obj": null
+                                                },
+                                                "Lparen": 626,
+                                                "Args": [
+                                                    {
+                                                        "Map": 627,
+                                                        "Key": {
+                                                            "NamePos": 631,
+                                                            "Name": "string",
+                                                            "Obj": null
+                                                        },
+                                                        "Value": {
+                                                            "Map": 638,
+                                                            "Key": {
+                                                                "X": {
+                                                                    "NamePos": 642,
+                                                                    "Name": "token",
+                                                                    "Obj": null
+                                                                },
+                                                                "Sel": {
+                                                                    "NamePos": 648,
+                                                                    "Name": "Pos",
+                                                                    "Obj": null
+                                                                }
+                                                            },
+                                                            "Value": {
+                                                                "NamePos": 652,
+                                                                "Name": "int",
+                                                                "Obj": null
+                                                            }
+                                                        }
+                                                    }
+                                                ],
+                                                "Ellipsis": 0,
+                                                "Rparen": 655
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "For": 659,
+                                        "Key": {
+                                            "NamePos": 663,
+                                            "Name": "_",
+                                            "Obj": null
+                                        },
+                                        "Value": {
+                                            "NamePos": 666,
+                                            "Name": "file",
+                                            "Obj": null
+                                        },
+                                        "TokPos": 671,
+                                        "Tok": 47,
+                                        "Range": 674,
+                                        "X": {
+                                            "NamePos": 680,
+                                            "Name": "files",
+                                            "Obj": null
+                                        },
+                                        "Body": {
+                                            "Lbrace": 686,
+                                            "List": [
+                                                {
+                                                    "Lhs": [
+                                                        {
+                                                            "NamePos": 691,
+                                                            "Name": "fset",
+                                                            "Obj": null
+                                                        }
+                                                    ],
+                                                    "TokPos": 696,
+                                                    "Tok": 47,
+                                                    "Rhs": [
+                                                        {
+                                                            "Fun": {
+                                                                "X": {
+                                                                    "NamePos": 699,
+                                                                    "Name": "token",
+                                                                    "Obj": null
+                                                                },
+                                                                "Sel": {
+                                                                    "NamePos": 705,
+                                                                    "Name": "NewFileSet",
+                                                                    "Obj": null
+                                                                }
+                                                            },
+                                                            "Lparen": 715,
+                                                            "Args": null,
+                                                            "Ellipsis": 0,
+                                                            "Rparen": 716
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "Lhs": [
+                                                        {
+                                                            "NamePos": 721,
+                                                            "Name": "filename",
+                                                            "Obj": null
+                                                        }
+                                                    ],
+                                                    "TokPos": 730,
+                                                    "Tok": 47,
+                                                    "Rhs": [
+                                                        {
+                                                            "Fun": {
+                                                                "X": {
+                                                                    "NamePos": 733,
+                                                                    "Name": "filepath",
+                                                                    "Obj": null
+                                                                },
+                                                                "Sel": {
+                                                                    "NamePos": 742,
+                                                                    "Name": "FromSlash",
+                                                                    "Obj": null
+                                                                }
+                                                            },
+                                                            "Lparen": 751,
+                                                            "Args": [
+                                                                {
+                                                                    "NamePos": 752,
+                                                                    "Name": "file",
+                                                                    "Obj": null
+                                                                }
+                                                            ],
+                                                            "Ellipsis": 0,
+                                                            "Rparen": 756
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "If": 761,
+                                                    "Init": null,
+                                                    "Cond": {
+                                                        "X": {
+                                                            "X": {
+                                                                "NamePos": 764,
+                                                                "Name": "args",
+                                                                "Obj": null
+                                                            },
+                                                            "Lbrack": 768,
+                                                            "Index": {
+                                                                "ValuePos": 769,
+                                                                "Kind": 5,
+                                                                "Value": "0"
+                                                            },
+                                                            "Rbrack": 770
+                                                        },
+                                                        "OpPos": 772,
+                                                        "Op": 39,
+                                                        "Y": {
+                                                            "ValuePos": 775,
+                                                            "Kind": 9,
+                                                            "Value": "\"--project-files\""
+                                                        }
+                                                    },
+                                                    "Body": {
+                                                        "Lbrace": 793,
+                                                        "List": [
+                                                            {
+                                                                "If": 799,
+                                                                "Init": {
+                                                                    "Lhs": [
+                                                                        {
+                                                                            "NamePos": 802,
+                                                                            "Name": "absolute",
+                                                                            "Obj": null
+                                                                        },
+                                                                        {
+                                                                            "NamePos": 812,
+                                                                            "Name": "err",
+                                                                            "Obj": null
+                                                                        }
+                                                                    ],
+                                                                    "TokPos": 816,
+                                                                    "Tok": 47,
+                                                                    "Rhs": [
+                                                                        {
+                                                                            "Fun": {
+                                                                                "X": {
+                                                                                    "NamePos": 819,
+                                                                                    "Name": "filepath",
+                                                                                    "Obj": null
+                                                                                },
+                                                                                "Sel": {
+                                                                                    "NamePos": 828,
+                                                                                    "Name": "Abs",
+                                                                                    "Obj": null
+                                                                                }
+                                                                            },
+                                                                            "Lparen": 831,
+                                                                            "Args": [
+                                                                                {
+                                                                                    "NamePos": 832,
+                                                                                    "Name": "filename",
+                                                                                    "Obj": null
+                                                                                }
+                                                                            ],
+                                                                            "Ellipsis": 0,
+                                                                            "Rparen": 840
+                                                                        }
+                                                                    ]
+                                                                },
+                                                                "Cond": {
+                                                                    "X": {
+                                                                        "NamePos": 843,
+                                                                        "Name": "err",
+                                                                        "Obj": null
+                                                                    },
+                                                                    "OpPos": 847,
+                                                                    "Op": 39,
+                                                                    "Y": {
+                                                                        "NamePos": 850,
+                                                                        "Name": "nil",
+                                                                        "Obj": null
+                                                                    }
+                                                                },
+                                                                "Body": {
+                                                                    "Lbrace": 854,
+                                                                    "List": [
+                                                                        {
+                                                                            "Lhs": [
+                                                                                {
+                                                                                    "NamePos": 861,
+                                                                                    "Name": "filename",
+                                                                                    "Obj": null
+                                                                                }
+                                                                            ],
+                                                                            "TokPos": 870,
+                                                                            "Tok": 42,
+                                                                            "Rhs": [
+                                                                                {
+                                                                                    "NamePos": 872,
+                                                                                    "Name": "absolute",
+                                                                                    "Obj": null
+                                                                                }
+                                                                            ]
+                                                                        }
+                                                                    ],
+                                                                    "Rbrace": 885
+                                                                },
+                                                                "Else": null
+                                                            }
+                                                        ],
+                                                        "Rbrace": 890
+                                                    },
+                                                    "Else": null
+                                                },
+                                                {
+                                                    "Lhs": [
+                                                        {
+                                                            "NamePos": 895,
+                                                            "Name": "tree",
+                                                            "Obj": null
+                                                        },
+                                                        {
+                                                            "NamePos": 901,
+                                                            "Name": "err",
+                                                            "Obj": null
+                                                        }
+                                                    ],
+                                                    "TokPos": 905,
+                                                    "Tok": 47,
+                                                    "Rhs": [
+                                                        {
+                                                            "Fun": {
+                                                                "NamePos": 908,
+                                                                "Name": "parseFile",
+                                                                "Obj": null
+                                                            },
+                                                            "Lparen": 917,
+                                                            "Args": [
+                                                                {
+                                                                    "NamePos": 918,
+                                                                    "Name": "fset",
+                                                                    "Obj": null
+                                                                },
+                                                                {
+                                                                    "NamePos": 924,
+                                                                    "Name": "filename",
+                                                                    "Obj": null
+                                                                }
+                                                            ],
+                                                            "Ellipsis": 0,
+                                                            "Rparen": 932
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "If": 937,
+                                                    "Init": null,
+                                                    "Cond": {
+                                                        "X": {
+                                                            "NamePos": 940,
+                                                            "Name": "err",
+                                                            "Obj": null
+                                                        },
+                                                        "OpPos": 944,
+                                                        "Op": 44,
+                                                        "Y": {
+                                                            "NamePos": 947,
+                                                            "Name": "nil",
+                                                            "Obj": null
+                                                        }
+                                                    },
+                                                    "Body": {
+                                                        "Lbrace": 951,
+                                                        "List": [
+                                                            {
+                                                                "If": 957,
+                                                                "Init": null,
+                                                                "Cond": {
+                                                                    "X": {
+                                                                        "X": {
+                                                                            "NamePos": 960,
+                                                                            "Name": "args",
+                                                                            "Obj": null
+                                                                        },
+                                                                        "Lbrack": 964,
+                                                                        "Index": {
+                                                                            "ValuePos": 965,
+                                                                            "Kind": 5,
+                                                                            "Value": "0"
+                                                                        },
+                                                                        "Rbrack": 966
+                                                                    },
+                                                                    "OpPos": 968,
+                                                                    "Op": 44,
+                                                                    "Y": {
+                                                                        "ValuePos": 971,
+                                                                        "Kind": 9,
+                                                                        "Value": "\"--project-files\""
+                                                                    }
+                                                                },
+                                                                "Body": {
+                                                                    "Lbrace": 989,
+                                                                    "List": [
+                                                                        {
+                                                                            "Return": 996,
+                                                                            "Results": [
+                                                                                {
+                                                                                    "NamePos": 1003,
+                                                                                    "Name": "err",
+                                                                                    "Obj": null
+                                                                                }
+                                                                            ]
+                                                                        }
+                                                                    ],
+                                                                    "Rbrace": 1011
+                                                                },
+                                                                "Else": null
+                                                            },
+                                                            {
+                                                                "Lhs": [
+                                                                    {
+                                                                        "X": {
+                                                                            "NamePos": 1017,
+                                                                            "Name": "problems",
+                                                                            "Obj": null
+                                                                        },
+                                                                        "Lbrack": 1025,
+                                                                        "Index": {
+                                                                            "NamePos": 1026,
+                                                                            "Name": "file",
+                                                                            "Obj": null
+                                                                        },
+                                                                        "Rbrack": 1030
+                                                                    }
+                                                                ],
+                                                                "TokPos": 1032,
+                                                                "Tok": 42,
+                                                                "Rhs": [
+                                                                    {
+                                                                        "Type": {
+                                                                            "Lbrack": 1034,
+                                                                            "Len": null,
+                                                                            "Elt": {
+                                                                                "NamePos": 1036,
+                                                                                "Name": "string",
+                                                                                "Obj": null
+                                                                            }
+                                                                        },
+                                                                        "Lbrace": 1042,
+                                                                        "Elts": [
+                                                                            {
+                                                                                "Fun": {
+                                                                                    "X": {
+                                                                                        "NamePos": 1043,
+                                                                                        "Name": "err",
+                                                                                        "Obj": null
+                                                                                    },
+                                                                                    "Sel": {
+                                                                                        "NamePos": 1047,
+                                                                                        "Name": "Error",
+                                                                                        "Obj": null
+                                                                                    }
+                                                                                },
+                                                                                "Lparen": 1052,
+                                                                                "Args": null,
+                                                                                "Ellipsis": 0,
+                                                                                "Rparen": 1053
+                                                                            }
+                                                                        ],
+                                                                        "Rbrace": 1054,
+                                                                        "Incomplete": false
+                                                                    }
+                                                                ]
+                                                            },
+                                                            {
+                                                                "TokPos": 1060,
+                                                                "Tok": 65,
+                                                                "Label": null
+                                                            }
+                                                        ],
+                                                        "Rbrace": 1072
+                                                    },
+                                                    "Else": null
+                                                },
+                                                {
+                                                    "Lhs": [
+                                                        {
+                                                            "X": {
+                                                                "NamePos": 1077,
+                                                                "Name": "trees",
+                                                                "Obj": null
+                                                            },
+                                                            "Lbrack": 1082,
+                                                            "Index": {
+                                                                "NamePos": 1083,
+                                                                "Name": "file",
+                                                                "Obj": null
+                                                            },
+                                                            "Rbrack": 1087
+                                                        }
+                                                    ],
+                                                    "TokPos": 1089,
+                                                    "Tok": 42,
+                                                    "Rhs": [
+                                                        {
+                                                            "NamePos": 1091,
+                                                            "Name": "tree",
+                                                            "Obj": null
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "If": 1099,
+                                                    "Init": null,
+                                                    "Cond": {
+                                                        "X": {
+                                                            "X": {
+                                                                "X": {
+                                                                    "NamePos": 1102,
+                                                                    "Name": "args",
+                                                                    "Obj": null
+                                                                },
+                                                                "Lbrack": 1106,
+                                                                "Index": {
+                                                                    "ValuePos": 1107,
+                                                                    "Kind": 5,
+                                                                    "Value": "0"
+                                                                },
+                                                                "Rbrack": 1108
+                                                            },
+                                                            "OpPos": 1110,
+                                                            "Op": 39,
+                                                            "Y": {
+                                                                "ValuePos": 1113,
+                                                                "Kind": 9,
+                                                                "Value": "\"--project-files\""
+                                                            }
+                                                        },
+                                                        "OpPos": 1131,
+                                                        "Op": 34,
+                                                        "Y": {
+                                                            "X": {
+                                                                "Fun": {
+                                                                    "NamePos": 1134,
+                                                                    "Name": "len",
+                                                                    "Obj": null
+                                                                },
+                                                                "Lparen": 1137,
+                                                                "Args": [
+                                                                    {
+                                                                        "X": {
+                                                                            "NamePos": 1138,
+                                                                            "Name": "tree",
+                                                                            "Obj": null
+                                                                        },
+                                                                        "Sel": {
+                                                                            "NamePos": 1143,
+                                                                            "Name": "Imports",
+                                                                            "Obj": null
+                                                                        }
+                                                                    }
+                                                                ],
+                                                                "Ellipsis": 0,
+                                                                "Rparen": 1150
+                                                            },
+                                                            "OpPos": 1152,
+                                                            "Op": 41,
+                                                            "Y": {
+                                                                "ValuePos": 1154,
+                                                                "Kind": 5,
+                                                                "Value": "0"
+                                                            }
+                                                        }
+                                                    },
+                                                    "Body": {
+                                                        "Lbrace": 1156,
+                                                        "List": [
+                                                            {
+                                                                "Lhs": [
+                                                                    {
+                                                                        "NamePos": 1162,
+                                                                        "Name": "lineByPosition",
+                                                                        "Obj": null
+                                                                    }
+                                                                ],
+                                                                "TokPos": 1177,
+                                                                "Tok": 47,
+                                                                "Rhs": [
+                                                                    {
+                                                                        "Fun": {
+                                                                            "NamePos": 1180,
+                                                                            "Name": "make",
+                                                                            "Obj": null
+                                                                        },
+                                                                        "Lparen": 1184,
+                                                                        "Args": [
+                                                                            {
+                                                                                "Map": 1185,
+                                                                                "Key": {
+                                                                                    "X": {
+                                                                                        "NamePos": 1189,
+                                                                                        "Name": "token",
+                                                                                        "Obj": null
+                                                                                    },
+                                                                                    "Sel": {
+                                                                                        "NamePos": 1195,
+                                                                                        "Name": "Pos",
+                                                                                        "Obj": null
+                                                                                    }
+                                                                                },
+                                                                                "Value": {
+                                                                                    "NamePos": 1199,
+                                                                                    "Name": "int",
+                                                                                    "Obj": null
+                                                                                }
+                                                                            },
+                                                                            {
+                                                                                "Fun": {
+                                                                                    "NamePos": 1204,
+                                                                                    "Name": "len",
+                                                                                    "Obj": null
+                                                                                },
+                                                                                "Lparen": 1207,
+                                                                                "Args": [
+                                                                                    {
+                                                                                        "X": {
+                                                                                            "NamePos": 1208,
+                                                                                            "Name": "tree",
+                                                                                            "Obj": null
+                                                                                        },
+                                                                                        "Sel": {
+                                                                                            "NamePos": 1213,
+                                                                                            "Name": "Imports",
+                                                                                            "Obj": null
+                                                                                        }
+                                                                                    }
+                                                                                ],
+                                                                                "Ellipsis": 0,
+                                                                                "Rparen": 1220
+                                                                            }
+                                                                        ],
+                                                                        "Ellipsis": 0,
+                                                                        "Rparen": 1221
+                                                                    }
+                                                                ]
+                                                            },
+                                                            {
+                                                                "For": 1227,
+                                                                "Key": {
+                                                                    "NamePos": 1231,
+                                                                    "Name": "_",
+                                                                    "Obj": null
+                                                                },
+                                                                "Value": {
+                                                                    "NamePos": 1234,
+                                                                    "Name": "spec",
+                                                                    "Obj": null
+                                                                },
+                                                                "TokPos": 1239,
+                                                                "Tok": 47,
+                                                                "Range": 1242,
+                                                                "X": {
+                                                                    "X": {
+                                                                        "NamePos": 1248,
+                                                                        "Name": "tree",
+                                                                        "Obj": null
+                                                                    },
+                                                                    "Sel": {
+                                                                        "NamePos": 1253,
+                                                                        "Name": "Imports",
+                                                                        "Obj": null
+                                                                    }
+                                                                },
+                                                                "Body": {
+                                                                    "Lbrace": 1261,
+                                                                    "List": [
+                                                                        {
+                                                                            "Lhs": [
+                                                                                {
+                                                                                    "X": {
+                                                                                        "NamePos": 1268,
+                                                                                        "Name": "lineByPosition",
+                                                                                        "Obj": null
+                                                                                    },
+                                                                                    "Lbrack": 1282,
+                                                                                    "Index": {
+                                                                                        "Fun": {
+                                                                                            "X": {
+                                                                                                "NamePos": 1283,
+                                                                                                "Name": "spec",
+                                                                                                "Obj": null
+                                                                                            },
+                                                                                            "Sel": {
+                                                                                                "NamePos": 1288,
+                                                                                                "Name": "Pos",
+                                                                                                "Obj": null
+                                                                                            }
+                                                                                        },
+                                                                                        "Lparen": 1291,
+                                                                                        "Args": null,
+                                                                                        "Ellipsis": 0,
+                                                                                        "Rparen": 1292
+                                                                                    },
+                                                                                    "Rbrack": 1293
+                                                                                }
+                                                                            ],
+                                                                            "TokPos": 1295,
+                                                                            "Tok": 42,
+                                                                            "Rhs": [
+                                                                                {
+                                                                                    "X": {
+                                                                                        "Fun": {
+                                                                                            "X": {
+                                                                                                "NamePos": 1297,
+                                                                                                "Name": "fset",
+                                                                                                "Obj": null
+                                                                                            },
+                                                                                            "Sel": {
+                                                                                                "NamePos": 1302,
+                                                                                                "Name": "PositionFor",
+                                                                                                "Obj": null
+                                                                                            }
+                                                                                        },
+                                                                                        "Lparen": 1313,
+                                                                                        "Args": [
+                                                                                            {
+                                                                                                "Fun": {
+                                                                                                    "X": {
+                                                                                                        "NamePos": 1314,
+                                                                                                        "Name": "spec",
+                                                                                                        "Obj": null
+                                                                                                    },
+                                                                                                    "Sel": {
+                                                                                                        "NamePos": 1319,
+                                                                                                        "Name": "Pos",
+                                                                                                        "Obj": null
+                                                                                                    }
+                                                                                                },
+                                                                                                "Lparen": 1322,
+                                                                                                "Args": null,
+                                                                                                "Ellipsis": 0,
+                                                                                                "Rparen": 1323
+                                                                                            },
+                                                                                            {
+                                                                                                "NamePos": 1326,
+                                                                                                "Name": "false",
+                                                                                                "Obj": null
+                                                                                            }
+                                                                                        ],
+                                                                                        "Ellipsis": 0,
+                                                                                        "Rparen": 1331
+                                                                                    },
+                                                                                    "Sel": {
+                                                                                        "NamePos": 1333,
+                                                                                        "Name": "Line",
+                                                                                        "Obj": null
+                                                                                    }
+                                                                                }
+                                                                            ]
+                                                                        }
+                                                                    ],
+                                                                    "Rbrace": 1342
+                                                                }
+                                                            },
+                                                            {
+                                                                "Lhs": [
+                                                                    {
+                                                                        "X": {
+                                                                            "NamePos": 1348,
+                                                                            "Name": "lines",
+                                                                            "Obj": null
+                                                                        },
+                                                                        "Lbrack": 1353,
+                                                                        "Index": {
+                                                                            "NamePos": 1354,
+                                                                            "Name": "file",
+                                                                            "Obj": null
+                                                                        },
+                                                                        "Rbrack": 1358
+                                                                    }
+                                                                ],
+                                                                "TokPos": 1360,
+                                                                "Tok": 42,
+                                                                "Rhs": [
+                                                                    {
+                                                                        "NamePos": 1362,
+                                                                        "Name": "lineByPosition",
+                                                                        "Obj": null
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ],
+                                                        "Rbrace": 1380
+                                                    },
+                                                    "Else": null
+                                                }
+                                            ],
+                                            "Rbrace": 1384
+                                        }
+                                    },
+                                    {
+                                        "Lhs": [
+                                            {
+                                                "NamePos": 1388,
+                                                "Name": "encoder",
+                                                "Obj": null
+                                            }
+                                        ],
+                                        "TokPos": 1396,
+                                        "Tok": 47,
+                                        "Rhs": [
+                                            {
+                                                "Fun": {
+                                                    "X": {
+                                                        "NamePos": 1399,
+                                                        "Name": "json",
+                                                        "Obj": null
+                                                    },
+                                                    "Sel": {
+                                                        "NamePos": 1404,
+                                                        "Name": "NewEncoder",
+                                                        "Obj": null
+                                                    }
+                                                },
+                                                "Lparen": 1414,
+                                                "Args": [
+                                                    {
+                                                        "X": {
+                                                            "NamePos": 1415,
+                                                            "Name": "os",
+                                                            "Obj": null
+                                                        },
+                                                        "Sel": {
+                                                            "NamePos": 1418,
+                                                            "Name": "Stdout",
+                                                            "Obj": null
+                                                        }
+                                                    }
+                                                ],
+                                                "Ellipsis": 0,
+                                                "Rparen": 1424
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "If": 1428,
+                                        "Init": null,
+                                        "Cond": {
+                                            "X": {
+                                                "X": {
+                                                    "NamePos": 1431,
+                                                    "Name": "args",
+                                                    "Obj": null
+                                                },
+                                                "Lbrack": 1435,
+                                                "Index": {
+                                                    "ValuePos": 1436,
+                                                    "Kind": 5,
+                                                    "Value": "0"
+                                                },
+                                                "Rbrack": 1437
+                                            },
+                                            "OpPos": 1439,
+                                            "Op": 39,
+                                            "Y": {
+                                                "ValuePos": 1442,
+                                                "Kind": 9,
+                                                "Value": "\"--project-files\""
+                                            }
+                                        },
+                                        "Body": {
+                                            "Lbrace": 1460,
+                                            "List": [
+                                                {
+                                                    "Return": 1465,
+                                                    "Results": [
+                                                        {
+                                                            "Fun": {
+                                                                "X": {
+                                                                    "NamePos": 1472,
+                                                                    "Name": "encoder",
+                                                                    "Obj": null
+                                                                },
+                                                                "Sel": {
+                                                                    "NamePos": 1480,
+                                                                    "Name": "Encode",
+                                                                    "Obj": null
+                                                                }
+                                                            },
+                                                            "Lparen": 1486,
+                                                            "Args": [
+                                                                {
+                                                                    "Type": {
+                                                                        "Map": 1487,
+                                                                        "Key": {
+                                                                            "NamePos": 1491,
+                                                                            "Name": "string",
+                                                                            "Obj": null
+                                                                        },
+                                                                        "Value": {
+                                                                            "NamePos": 1498,
+                                                                            "Name": "any",
+                                                                            "Obj": null
+                                                                        }
+                                                                    },
+                                                                    "Lbrace": 1501,
+                                                                    "Elts": [
+                                                                        {
+                                                                            "Key": {
+                                                                                "ValuePos": 1502,
+                                                                                "Kind": 9,
+                                                                                "Value": "\"trees\""
+                                                                            },
+                                                                            "Colon": 1509,
+                                                                            "Value": {
+                                                                                "NamePos": 1511,
+                                                                                "Name": "trees",
+                                                                                "Obj": null
+                                                                            }
+                                                                        },
+                                                                        {
+                                                                            "Key": {
+                                                                                "ValuePos": 1518,
+                                                                                "Kind": 9,
+                                                                                "Value": "\"errors\""
+                                                                            },
+                                                                            "Colon": 1526,
+                                                                            "Value": {
+                                                                                "NamePos": 1528,
+                                                                                "Name": "problems",
+                                                                                "Obj": null
+                                                                            }
+                                                                        },
+                                                                        {
+                                                                            "Key": {
+                                                                                "ValuePos": 1538,
+                                                                                "Kind": 9,
+                                                                                "Value": "\"lines\""
+                                                                            },
+                                                                            "Colon": 1545,
+                                                                            "Value": {
+                                                                                "NamePos": 1547,
+                                                                                "Name": "lines",
+                                                                                "Obj": null
+                                                                            }
+                                                                        }
+                                                                    ],
+                                                                    "Rbrace": 1552,
+                                                                    "Incomplete": false
+                                                                }
+                                                            ],
+                                                            "Ellipsis": 0,
+                                                            "Rparen": 1553
+                                                        }
+                                                    ]
+                                                }
+                                            ],
+                                            "Rbrace": 1557
+                                        },
+                                        "Else": null
+                                    },
+                                    {
+                                        "Return": 1561,
+                                        "Results": [
+                                            {
+                                                "Fun": {
+                                                    "X": {
+                                                        "NamePos": 1568,
+                                                        "Name": "encoder",
+                                                        "Obj": null
+                                                    },
+                                                    "Sel": {
+                                                        "NamePos": 1576,
+                                                        "Name": "Encode",
+                                                        "Obj": null
+                                                    }
+                                                },
+                                                "Lparen": 1582,
+                                                "Args": [
+                                                    {
+                                                        "NamePos": 1583,
+                                                        "Name": "trees",
+                                                        "Obj": null
+                                                    }
+                                                ],
+                                                "Ellipsis": 0,
+                                                "Rparen": 1588
+                                            }
+                                        ]
+                                    }
+                                ],
+                                "Rbrace": 1591
+                            },
+                            "Else": null
+                        },
+                        {
+                            "Decl": {
+                                "Doc": null,
+                                "TokPos": 1594,
+                                "Tok": 64,
+                                "Lparen": 0,
+                                "Specs": [
+                                    {
+                                        "Doc": null,
+                                        "Names": [
+                                            {
+                                                "NamePos": 1600,
+                                                "Name": "vendorFlag",
+                                                "Obj": null
+                                            }
+                                        ],
+                                        "Type": null,
+                                        "Values": [
+                                            {
+                                                "ValuePos": 1613,
+                                                "Kind": 9,
+                                                "Value": "\"--include-vendor\""
+                                            }
+                                        ],
+                                        "Comment": null
+                                    }
+                                ],
+                                "Rparen": 0
+                            }
+                        },
+                        {
+                            "Lhs": [
+                                {
+                                    "NamePos": 1633,
+                                    "Name": "flagIndex",
+                                    "Obj": null
+                                }
+                            ],
+                            "TokPos": 1643,
+                            "Tok": 47,
+                            "Rhs": [
+                                {
+                                    "Fun": {
+                                        "X": {
+                                            "NamePos": 1646,
+                                            "Name": "slices",
+                                            "Obj": null
+                                        },
+                                        "Sel": {
+                                            "NamePos": 1653,
+                                            "Name": "Index",
+                                            "Obj": null
+                                        }
+                                    },
+                                    "Lparen": 1658,
+                                    "Args": [
+                                        {
+                                            "NamePos": 1659,
+                                            "Name": "args",
+                                            "Obj": null
+                                        },
+                                        {
+                                            "NamePos": 1665,
+                                            "Name": "vendorFlag",
+                                            "Obj": null
+                                        }
+                                    ],
+                                    "Ellipsis": 0,
+                                    "Rparen": 1675
+                                }
+                            ]
+                        },
+                        {
+                            "Lhs": [
+                                {
+                                    "NamePos": 1678,
+                                    "Name": "includeVendor",
+                                    "Obj": null
+                                }
+                            ],
+                            "TokPos": 1692,
+                            "Tok": 47,
+                            "Rhs": [
+                                {
+                                    "X": {
+                                        "NamePos": 1695,
+                                        "Name": "flagIndex",
+                                        "Obj": null
+                                    },
+                                    "OpPos": 1705,
+                                    "Op": 46,
+                                    "Y": {
+                                        "ValuePos": 1708,
+                                        "Kind": 5,
+                                        "Value": "0"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "If": 1711,
+                            "Init": null,
+                            "Cond": {
+                                "NamePos": 1714,
+                                "Name": "includeVendor",
+                                "Obj": null
+                            },
+                            "Body": {
+                                "Lbrace": 1728,
+                                "List": [
+                                    {
+                                        "Lhs": [
+                                            {
+                                                "NamePos": 1732,
+                                                "Name": "args",
+                                                "Obj": null
+                                            }
+                                        ],
+                                        "TokPos": 1737,
+                                        "Tok": 42,
+                                        "Rhs": [
+                                            {
+                                                "Fun": {
+                                                    "X": {
+                                                        "NamePos": 1739,
+                                                        "Name": "slices",
+                                                        "Obj": null
+                                                    },
+                                                    "Sel": {
+                                                        "NamePos": 1746,
+                                                        "Name": "Delete",
+                                                        "Obj": null
+                                                    }
+                                                },
+                                                "Lparen": 1752,
+                                                "Args": [
+                                                    {
+                                                        "NamePos": 1753,
+                                                        "Name": "args",
+                                                        "Obj": null
+                                                    },
+                                                    {
+                                                        "NamePos": 1759,
+                                                        "Name": "flagIndex",
+                                                        "Obj": null
+                                                    },
+                                                    {
+                                                        "X": {
+                                                            "NamePos": 1770,
+                                                            "Name": "flagIndex",
+                                                            "Obj": null
+                                                        },
+                                                        "OpPos": 1779,
+                                                        "Op": 12,
+                                                        "Y": {
+                                                            "ValuePos": 1780,
+                                                            "Kind": 5,
+                                                            "Value": "1"
+                                                        }
+                                                    }
+                                                ],
+                                                "Ellipsis": 0,
+                                                "Rparen": 1781
+                                            }
+                                        ]
+                                    }
+                                ],
+                                "Rbrace": 1784
+                            },
+                            "Else": null
+                        },
+                        {
+                            "If": 1787,
+                            "Init": null,
+                            "Cond": {
+                                "X": {
+                                    "X": {
+                                        "Fun": {
+                                            "NamePos": 1790,
+                                            "Name": "len",
+                                            "Obj": null
+                                        },
+                                        "Lparen": 1793,
+                                        "Args": [
+                                            {
+                                                "NamePos": 1794,
+                                                "Name": "args",
+                                                "Obj": null
+                                            }
+                                        ],
+                                        "Ellipsis": 0,
+                                        "Rparen": 1798
+                                    },
+                                    "OpPos": 1800,
+                                    "Op": 44,
+                                    "Y": {
+                                        "ValuePos": 1803,
+                                        "Kind": 5,
+                                        "Value": "1"
+                                    }
+                                },
+                                "OpPos": 1805,
+                                "Op": 35,
+                                "Y": {
+                                    "X": {
+                                        "X": {
+                                            "NamePos": 1808,
+                                            "Name": "args",
+                                            "Obj": null
+                                        },
+                                        "Lbrack": 1812,
+                                        "Index": {
+                                            "ValuePos": 1813,
+                                            "Kind": 5,
+                                            "Value": "0"
+                                        },
+                                        "Rbrack": 1814
+                                    },
+                                    "OpPos": 1816,
+                                    "Op": 39,
+                                    "Y": {
+                                        "NamePos": 1819,
+                                        "Name": "vendorFlag",
+                                        "Obj": null
+                                    }
+                                }
+                            },
+                            "Body": {
+                                "Lbrace": 1830,
+                                "List": [
+                                    {
+                                        "Return": 1834,
+                                        "Results": [
+                                            {
+                                                "Fun": {
+                                                    "X": {
+                                                        "NamePos": 1841,
+                                                        "Name": "fmt",
+                                                        "Obj": null
+                                                    },
+                                                    "Sel": {
+                                                        "NamePos": 1845,
+                                                        "Name": "Errorf",
+                                                        "Obj": null
+                                                    }
+                                                },
+                                                "Lparen": 1851,
+                                                "Args": [
+                                                    {
+                                                        "ValuePos": 1852,
+                                                        "Kind": 9,
+                                                        "Value": "\"usage: ast-go [--include-vendor] FILE|DIR\""
+                                                    }
+                                                ],
+                                                "Ellipsis": 0,
+                                                "Rparen": 1895
+                                            }
+                                        ]
+                                    }
+                                ],
+                                "Rbrace": 1898
+                            },
+                            "Else": null
+                        },
+                        {
+                            "Lhs": [
+                                {
+                                    "NamePos": 1902,
+                                    "Name": "path",
+                                    "Obj": null
+                                }
+                            ],
+                            "TokPos": 1907,
+                            "Tok": 47,
+                            "Rhs": [
+                                {
+                                    "X": {
+                                        "NamePos": 1910,
+                                        "Name": "args",
+                                        "Obj": null
+                                    },
+                                    "Lbrack": 1914,
+                                    "Index": {
+                                        "ValuePos": 1915,
+                                        "Kind": 5,
+                                        "Value": "0"
+                                    },
+                                    "Rbrack": 1916
+                                }
+                            ]
+                        },
+                        {
+                            "Lhs": [
+                                {
+                                    "NamePos": 1919,
+                                    "Name": "info",
+                                    "Obj": null
+                                },
+                                {
+                                    "NamePos": 1925,
+                                    "Name": "err",
+                                    "Obj": null
+                                }
+                            ],
+                            "TokPos": 1929,
+                            "Tok": 47,
+                            "Rhs": [
+                                {
+                                    "Fun": {
+                                        "X": {
+                                            "NamePos": 1932,
+                                            "Name": "os",
+                                            "Obj": null
+                                        },
+                                        "Sel": {
+                                            "NamePos": 1935,
+                                            "Name": "Stat",
+                                            "Obj": null
+                                        }
+                                    },
+                                    "Lparen": 1939,
+                                    "Args": [
+                                        {
+                                            "NamePos": 1940,
+                                            "Name": "path",
+                                            "Obj": null
+                                        }
+                                    ],
+                                    "Ellipsis": 0,
+                                    "Rparen": 1944
+                                }
+                            ]
+                        },
+                        {
+                            "If": 1947,
+                            "Init": null,
+                            "Cond": {
+                                "X": {
+                                    "NamePos": 1950,
+                                    "Name": "err",
+                                    "Obj": null
+                                },
+                                "OpPos": 1954,
+                                "Op": 44,
+                                "Y": {
+                                    "NamePos": 1957,
+                                    "Name": "nil",
+                                    "Obj": null
+                                }
+                            },
+                            "Body": {
+                                "Lbrace": 1961,
+                                "List": [
+                                    {
+                                        "Return": 1965,
+                                        "Results": [
+                                            {
+                                                "NamePos": 1972,
+                                                "Name": "err",
+                                                "Obj": null
+                                            }
+                                        ]
+                                    }
+                                ],
+                                "Rbrace": 1977
+                            },
+                            "Else": null
+                        },
+                        {
+                            "Lhs": [
+                                {
+                                    "NamePos": 1981,
+                                    "Name": "encoder",
+                                    "Obj": null
+                                }
+                            ],
+                            "TokPos": 1989,
+                            "Tok": 47,
+                            "Rhs": [
+                                {
+                                    "Fun": {
+                                        "X": {
+                                            "NamePos": 1992,
+                                            "Name": "json",
+                                            "Obj": null
+                                        },
+                                        "Sel": {
+                                            "NamePos": 1997,
+                                            "Name": "NewEncoder",
+                                            "Obj": null
+                                        }
+                                    },
+                                    "Lparen": 2007,
+                                    "Args": [
+                                        {
+                                            "X": {
+                                                "NamePos": 2008,
+                                                "Name": "os",
+                                                "Obj": null
+                                            },
+                                            "Sel": {
+                                                "NamePos": 2011,
+                                                "Name": "Stdout",
+                                                "Obj": null
+                                            }
+                                        }
+                                    ],
+                                    "Ellipsis": 0,
+                                    "Rparen": 2017
+                                }
+                            ]
+                        },
+                        {
+                            "If": 2020,
+                            "Init": null,
+                            "Cond": {
+                                "OpPos": 2023,
+                                "Op": 43,
+                                "X": {
+                                    "Fun": {
+                                        "X": {
+                                            "NamePos": 2024,
+                                            "Name": "info",
+                                            "Obj": null
+                                        },
+                                        "Sel": {
+                                            "NamePos": 2029,
+                                            "Name": "IsDir",
+                                            "Obj": null
+                                        }
+                                    },
+                                    "Lparen": 2034,
+                                    "Args": null,
+                                    "Ellipsis": 0,
+                                    "Rparen": 2035
+                                }
+                            },
+                            "Body": {
+                                "Lbrace": 2037,
+                                "List": [
+                                    {
+                                        "Lhs": [
+                                            {
+                                                "NamePos": 2041,
+                                                "Name": "tree",
+                                                "Obj": null
+                                            },
+                                            {
+                                                "NamePos": 2047,
+                                                "Name": "err",
+                                                "Obj": null
+                                            }
+                                        ],
+                                        "TokPos": 2051,
+                                        "Tok": 47,
+                                        "Rhs": [
+                                            {
+                                                "Fun": {
+                                                    "NamePos": 2054,
+                                                    "Name": "parseFile",
+                                                    "Obj": null
+                                                },
+                                                "Lparen": 2063,
+                                                "Args": [
+                                                    {
+                                                        "Fun": {
+                                                            "X": {
+                                                                "NamePos": 2064,
+                                                                "Name": "token",
+                                                                "Obj": null
+                                                            },
+                                                            "Sel": {
+                                                                "NamePos": 2070,
+                                                                "Name": "NewFileSet",
+                                                                "Obj": null
+                                                            }
+                                                        },
+                                                        "Lparen": 2080,
+                                                        "Args": null,
+                                                        "Ellipsis": 0,
+                                                        "Rparen": 2081
+                                                    },
+                                                    {
+                                                        "NamePos": 2084,
+                                                        "Name": "path",
+                                                        "Obj": null
+                                                    }
+                                                ],
+                                                "Ellipsis": 0,
+                                                "Rparen": 2088
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "If": 2092,
+                                        "Init": null,
+                                        "Cond": {
+                                            "X": {
+                                                "NamePos": 2095,
+                                                "Name": "err",
+                                                "Obj": null
+                                            },
+                                            "OpPos": 2099,
+                                            "Op": 44,
+                                            "Y": {
+                                                "NamePos": 2102,
+                                                "Name": "nil",
+                                                "Obj": null
+                                            }
+                                        },
+                                        "Body": {
+                                            "Lbrace": 2106,
+                                            "List": [
+                                                {
+                                                    "Return": 2111,
+                                                    "Results": [
+                                                        {
+                                                            "NamePos": 2118,
+                                                            "Name": "err",
+                                                            "Obj": null
+                                                        }
+                                                    ]
+                                                }
+                                            ],
+                                            "Rbrace": 2124
+                                        },
+                                        "Else": null
+                                    },
+                                    {
+                                        "Return": 2128,
+                                        "Results": [
+                                            {
+                                                "Fun": {
+                                                    "X": {
+                                                        "NamePos": 2135,
+                                                        "Name": "encoder",
+                                                        "Obj": null
+                                                    },
+                                                    "Sel": {
+                                                        "NamePos": 2143,
+                                                        "Name": "Encode",
+                                                        "Obj": null
+                                                    }
+                                                },
+                                                "Lparen": 2149,
+                                                "Args": [
+                                                    {
+                                                        "NamePos": 2150,
+                                                        "Name": "tree",
+                                                        "Obj": null
+                                                    }
+                                                ],
+                                                "Ellipsis": 0,
+                                                "Rparen": 2154
+                                            }
+                                        ]
+                                    }
+                                ],
+                                "Rbrace": 2157
+                            },
+                            "Else": null
+                        },
+                        {
+                            "Lhs": [
+                                {
+                                    "NamePos": 2161,
+                                    "Name": "trees",
+                                    "Obj": null
+                                }
+                            ],
+                            "TokPos": 2167,
+                            "Tok": 47,
+                            "Rhs": [
+                                {
+                                    "Fun": {
+                                        "NamePos": 2170,
+                                        "Name": "make",
+                                        "Obj": null
+                                    },
+                                    "Lparen": 2174,
+                                    "Args": [
+                                        {
+                                            "Map": 2175,
+                                            "Key": {
+                                                "NamePos": 2179,
+                                                "Name": "string",
+                                                "Obj": null
+                                            },
+                                            "Value": {
+                                                "Star": 2186,
+                                                "X": {
+                                                    "X": {
+                                                        "NamePos": 2187,
+                                                        "Name": "ast",
+                                                        "Obj": null
+                                                    },
+                                                    "Sel": {
+                                                        "NamePos": 2191,
+                                                        "Name": "File",
+                                                        "Obj": null
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    ],
+                                    "Ellipsis": 0,
+                                    "Rparen": 2195
+                                }
+                            ]
+                        },
+                        {
+                            "Lhs": [
+                                {
+                                    "NamePos": 2198,
+                                    "Name": "err",
+                                    "Obj": null
+                                }
+                            ],
+                            "TokPos": 2202,
+                            "Tok": 42,
+                            "Rhs": [
+                                {
+                                    "Fun": {
+                                        "X": {
+                                            "NamePos": 2204,
+                                            "Name": "fs",
+                                            "Obj": null
+                                        },
+                                        "Sel": {
+                                            "NamePos": 2207,
+                                            "Name": "WalkDir",
+                                            "Obj": null
+                                        }
+                                    },
+                                    "Lparen": 2214,
+                                    "Args": [
+                                        {
+                                            "Fun": {
+                                                "X": {
+                                                    "NamePos": 2215,
+                                                    "Name": "os",
+                                                    "Obj": null
+                                                },
+                                                "Sel": {
+                                                    "NamePos": 2218,
+                                                    "Name": "DirFS",
+                                                    "Obj": null
+                                                }
+                                            },
+                                            "Lparen": 2223,
+                                            "Args": [
+                                                {
+                                                    "NamePos": 2224,
+                                                    "Name": "path",
+                                                    "Obj": null
+                                                }
+                                            ],
+                                            "Ellipsis": 0,
+                                            "Rparen": 2228
+                                        },
+                                        {
+                                            "ValuePos": 2231,
+                                            "Kind": 9,
+                                            "Value": "\".\""
+                                        },
+                                        {
+                                            "Type": {
+                                                "Func": 2236,
+                                                "TypeParams": null,
+                                                "Params": {
+                                                    "Opening": 2240,
+                                                    "List": [
+                                                        {
+                                                            "Doc": null,
+                                                            "Names": [
+                                                                {
+                                                                    "NamePos": 2241,
+                                                                    "Name": "name",
+                                                                    "Obj": null
+                                                                }
+                                                            ],
+                                                            "Type": {
+                                                                "NamePos": 2246,
+                                                                "Name": "string",
+                                                                "Obj": null
+                                                            },
+                                                            "Tag": null,
+                                                            "Comment": null
+                                                        },
+                                                        {
+                                                            "Doc": null,
+                                                            "Names": [
+                                                                {
+                                                                    "NamePos": 2254,
+                                                                    "Name": "entry",
+                                                                    "Obj": null
+                                                                }
+                                                            ],
+                                                            "Type": {
+                                                                "X": {
+                                                                    "NamePos": 2260,
+                                                                    "Name": "fs",
+                                                                    "Obj": null
+                                                                },
+                                                                "Sel": {
+                                                                    "NamePos": 2263,
+                                                                    "Name": "DirEntry",
+                                                                    "Obj": null
+                                                                }
+                                                            },
+                                                            "Tag": null,
+                                                            "Comment": null
+                                                        },
+                                                        {
+                                                            "Doc": null,
+                                                            "Names": [
+                                                                {
+                                                                    "NamePos": 2273,
+                                                                    "Name": "err",
+                                                                    "Obj": null
+                                                                }
+                                                            ],
+                                                            "Type": {
+                                                                "NamePos": 2277,
+                                                                "Name": "error",
+                                                                "Obj": null
+                                                            },
+                                                            "Tag": null,
+                                                            "Comment": null
+                                                        }
+                                                    ],
+                                                    "Closing": 2282
+                                                },
+                                                "Results": {
+                                                    "Opening": 0,
+                                                    "List": [
+                                                        {
+                                                            "Doc": null,
+                                                            "Names": null,
+                                                            "Type": {
+                                                                "NamePos": 2284,
+                                                                "Name": "error",
+                                                                "Obj": null
+                                                            },
+                                                            "Tag": null,
+                                                            "Comment": null
+                                                        }
+                                                    ],
+                                                    "Closing": 0
+                                                }
+                                            },
+                                            "Body": {
+                                                "Lbrace": 2290,
+                                                "List": [
+                                                    {
+                                                        "If": 2294,
+                                                        "Init": null,
+                                                        "Cond": {
+                                                            "X": {
+                                                                "NamePos": 2297,
+                                                                "Name": "err",
+                                                                "Obj": null
+                                                            },
+                                                            "OpPos": 2301,
+                                                            "Op": 44,
+                                                            "Y": {
+                                                                "NamePos": 2304,
+                                                                "Name": "nil",
+                                                                "Obj": null
+                                                            }
+                                                        },
+                                                        "Body": {
+                                                            "Lbrace": 2308,
+                                                            "List": [
+                                                                {
+                                                                    "Return": 2313,
+                                                                    "Results": [
+                                                                        {
+                                                                            "NamePos": 2320,
+                                                                            "Name": "err",
+                                                                            "Obj": null
+                                                                        }
+                                                                    ]
+                                                                }
+                                                            ],
+                                                            "Rbrace": 2326
+                                                        },
+                                                        "Else": null
+                                                    },
+                                                    {
+                                                        "If": 2330,
+                                                        "Init": null,
+                                                        "Cond": {
+                                                            "X": {
+                                                                "X": {
+                                                                    "OpPos": 2333,
+                                                                    "Op": 43,
+                                                                    "X": {
+                                                                        "NamePos": 2334,
+                                                                        "Name": "includeVendor",
+                                                                        "Obj": null
+                                                                    }
+                                                                },
+                                                                "OpPos": 2348,
+                                                                "Op": 34,
+                                                                "Y": {
+                                                                    "Fun": {
+                                                                        "X": {
+                                                                            "NamePos": 2351,
+                                                                            "Name": "entry",
+                                                                            "Obj": null
+                                                                        },
+                                                                        "Sel": {
+                                                                            "NamePos": 2357,
+                                                                            "Name": "IsDir",
+                                                                            "Obj": null
+                                                                        }
+                                                                    },
+                                                                    "Lparen": 2362,
+                                                                    "Args": null,
+                                                                    "Ellipsis": 0,
+                                                                    "Rparen": 2363
+                                                                }
+                                                            },
+                                                            "OpPos": 2365,
+                                                            "Op": 34,
+                                                            "Y": {
+                                                                "X": {
+                                                                    "Fun": {
+                                                                        "X": {
+                                                                            "NamePos": 2368,
+                                                                            "Name": "entry",
+                                                                            "Obj": null
+                                                                        },
+                                                                        "Sel": {
+                                                                            "NamePos": 2374,
+                                                                            "Name": "Name",
+                                                                            "Obj": null
+                                                                        }
+                                                                    },
+                                                                    "Lparen": 2378,
+                                                                    "Args": null,
+                                                                    "Ellipsis": 0,
+                                                                    "Rparen": 2379
+                                                                },
+                                                                "OpPos": 2381,
+                                                                "Op": 39,
+                                                                "Y": {
+                                                                    "ValuePos": 2384,
+                                                                    "Kind": 9,
+                                                                    "Value": "\"vendor\""
+                                                                }
+                                                            }
+                                                        },
+                                                        "Body": {
+                                                            "Lbrace": 2393,
+                                                            "List": [
+                                                                {
+                                                                    "Return": 2398,
+                                                                    "Results": [
+                                                                        {
+                                                                            "X": {
+                                                                                "NamePos": 2405,
+                                                                                "Name": "fs",
+                                                                                "Obj": null
+                                                                            },
+                                                                            "Sel": {
+                                                                                "NamePos": 2408,
+                                                                                "Name": "SkipDir",
+                                                                                "Obj": null
+                                                                            }
+                                                                        }
+                                                                    ]
+                                                                }
+                                                            ],
+                                                            "Rbrace": 2418
+                                                        },
+                                                        "Else": null
+                                                    },
+                                                    {
+                                                        "If": 2422,
+                                                        "Init": null,
+                                                        "Cond": {
+                                                            "X": {
+                                                                "OpPos": 2425,
+                                                                "Op": 43,
+                                                                "X": {
+                                                                    "Fun": {
+                                                                        "X": {
+                                                                            "Fun": {
+                                                                                "X": {
+                                                                                    "NamePos": 2426,
+                                                                                    "Name": "entry",
+                                                                                    "Obj": null
+                                                                                },
+                                                                                "Sel": {
+                                                                                    "NamePos": 2432,
+                                                                                    "Name": "Type",
+                                                                                    "Obj": null
+                                                                                }
+                                                                            },
+                                                                            "Lparen": 2436,
+                                                                            "Args": null,
+                                                                            "Ellipsis": 0,
+                                                                            "Rparen": 2437
+                                                                        },
+                                                                        "Sel": {
+                                                                            "NamePos": 2439,
+                                                                            "Name": "IsRegular",
+                                                                            "Obj": null
+                                                                        }
+                                                                    },
+                                                                    "Lparen": 2448,
+                                                                    "Args": null,
+                                                                    "Ellipsis": 0,
+                                                                    "Rparen": 2449
+                                                                }
+                                                            },
+                                                            "OpPos": 2451,
+                                                            "Op": 35,
+                                                            "Y": {
+                                                                "X": {
+                                                                    "Fun": {
+                                                                        "X": {
+                                                                            "NamePos": 2454,
+                                                                            "Name": "filepath",
+                                                                            "Obj": null
+                                                                        },
+                                                                        "Sel": {
+                                                                            "NamePos": 2463,
+                                                                            "Name": "Ext",
+                                                                            "Obj": null
+                                                                        }
+                                                                    },
+                                                                    "Lparen": 2466,
+                                                                    "Args": [
+                                                                        {
+                                                                            "NamePos": 2467,
+                                                                            "Name": "name",
+                                                                            "Obj": null
+                                                                        }
+                                                                    ],
+                                                                    "Ellipsis": 0,
+                                                                    "Rparen": 2471
+                                                                },
+                                                                "OpPos": 2473,
+                                                                "Op": 44,
+                                                                "Y": {
+                                                                    "ValuePos": 2476,
+                                                                    "Kind": 9,
+                                                                    "Value": "\".go\""
+                                                                }
+                                                            }
+                                                        },
+                                                        "Body": {
+                                                            "Lbrace": 2482,
+                                                            "List": [
+                                                                {
+                                                                    "Return": 2487,
+                                                                    "Results": [
+                                                                        {
+                                                                            "NamePos": 2494,
+                                                                            "Name": "nil",
+                                                                            "Obj": null
+                                                                        }
+                                                                    ]
+                                                                }
+                                                            ],
+                                                            "Rbrace": 2500
+                                                        },
+                                                        "Else": null
+                                                    },
+                                                    {
+                                                        "Lhs": [
+                                                            {
+                                                                "NamePos": 2504,
+                                                                "Name": "tree",
+                                                                "Obj": null
+                                                            },
+                                                            {
+                                                                "NamePos": 2510,
+                                                                "Name": "err",
+                                                                "Obj": null
+                                                            }
+                                                        ],
+                                                        "TokPos": 2514,
+                                                        "Tok": 47,
+                                                        "Rhs": [
+                                                            {
+                                                                "Fun": {
+                                                                    "NamePos": 2517,
+                                                                    "Name": "parseFile",
+                                                                    "Obj": null
+                                                                },
+                                                                "Lparen": 2526,
+                                                                "Args": [
+                                                                    {
+                                                                        "Fun": {
+                                                                            "X": {
+                                                                                "NamePos": 2527,
+                                                                                "Name": "token",
+                                                                                "Obj": null
+                                                                            },
+                                                                            "Sel": {
+                                                                                "NamePos": 2533,
+                                                                                "Name": "NewFileSet",
+                                                                                "Obj": null
+                                                                            }
+                                                                        },
+                                                                        "Lparen": 2543,
+                                                                        "Args": null,
+                                                                        "Ellipsis": 0,
+                                                                        "Rparen": 2544
+                                                                    },
+                                                                    {
+                                                                        "Fun": {
+                                                                            "X": {
+                                                                                "NamePos": 2547,
+                                                                                "Name": "filepath",
+                                                                                "Obj": null
+                                                                            },
+                                                                            "Sel": {
+                                                                                "NamePos": 2556,
+                                                                                "Name": "Join",
+                                                                                "Obj": null
+                                                                            }
+                                                                        },
+                                                                        "Lparen": 2560,
+                                                                        "Args": [
+                                                                            {
+                                                                                "NamePos": 2561,
+                                                                                "Name": "path",
+                                                                                "Obj": null
+                                                                            },
+                                                                            {
+                                                                                "Fun": {
+                                                                                    "X": {
+                                                                                        "NamePos": 2567,
+                                                                                        "Name": "filepath",
+                                                                                        "Obj": null
+                                                                                    },
+                                                                                    "Sel": {
+                                                                                        "NamePos": 2576,
+                                                                                        "Name": "FromSlash",
+                                                                                        "Obj": null
+                                                                                    }
+                                                                                },
+                                                                                "Lparen": 2585,
+                                                                                "Args": [
+                                                                                    {
+                                                                                        "NamePos": 2586,
+                                                                                        "Name": "name",
+                                                                                        "Obj": null
+                                                                                    }
+                                                                                ],
+                                                                                "Ellipsis": 0,
+                                                                                "Rparen": 2590
+                                                                            }
+                                                                        ],
+                                                                        "Ellipsis": 0,
+                                                                        "Rparen": 2591
+                                                                    }
+                                                                ],
+                                                                "Ellipsis": 0,
+                                                                "Rparen": 2592
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "If": 2596,
+                                                        "Init": null,
+                                                        "Cond": {
+                                                            "X": {
+                                                                "NamePos": 2599,
+                                                                "Name": "err",
+                                                                "Obj": null
+                                                            },
+                                                            "OpPos": 2603,
+                                                            "Op": 44,
+                                                            "Y": {
+                                                                "NamePos": 2606,
+                                                                "Name": "nil",
+                                                                "Obj": null
+                                                            }
+                                                        },
+                                                        "Body": {
+                                                            "Lbrace": 2610,
+                                                            "List": [
+                                                                {
+                                                                    "Return": 2615,
+                                                                    "Results": [
+                                                                        {
+                                                                            "NamePos": 2622,
+                                                                            "Name": "err",
+                                                                            "Obj": null
+                                                                        }
+                                                                    ]
+                                                                }
+                                                            ],
+                                                            "Rbrace": 2628
+                                                        },
+                                                        "Else": null
+                                                    },
+                                                    {
+                                                        "Lhs": [
+                                                            {
+                                                                "X": {
+                                                                    "NamePos": 2632,
+                                                                    "Name": "trees",
+                                                                    "Obj": null
+                                                                },
+                                                                "Lbrack": 2637,
+                                                                "Index": {
+                                                                    "NamePos": 2638,
+                                                                    "Name": "name",
+                                                                    "Obj": null
+                                                                },
+                                                                "Rbrack": 2642
+                                                            }
+                                                        ],
+                                                        "TokPos": 2644,
+                                                        "Tok": 42,
+                                                        "Rhs": [
+                                                            {
+                                                                "NamePos": 2646,
+                                                                "Name": "tree",
+                                                                "Obj": null
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "Return": 2653,
+                                                        "Results": [
+                                                            {
+                                                                "NamePos": 2660,
+                                                                "Name": "nil",
+                                                                "Obj": null
+                                                            }
+                                                        ]
+                                                    }
+                                                ],
+                                                "Rbrace": 2665
+                                            }
+                                        }
+                                    ],
+                                    "Ellipsis": 0,
+                                    "Rparen": 2666
+                                }
+                            ]
+                        },
+                        {
+                            "If": 2669,
+                            "Init": null,
+                            "Cond": {
+                                "X": {
+                                    "NamePos": 2672,
+                                    "Name": "err",
+                                    "Obj": null
+                                },
+                                "OpPos": 2676,
+                                "Op": 44,
+                                "Y": {
+                                    "NamePos": 2679,
+                                    "Name": "nil",
+                                    "Obj": null
+                                }
+                            },
+                            "Body": {
+                                "Lbrace": 2683,
+                                "List": [
+                                    {
+                                        "Return": 2687,
+                                        "Results": [
+                                            {
+                                                "NamePos": 2694,
+                                                "Name": "err",
+                                                "Obj": null
+                                            }
+                                        ]
+                                    }
+                                ],
+                                "Rbrace": 2699
+                            },
+                            "Else": null
+                        },
+                        {
+                            "Return": 2702,
+                            "Results": [
+                                {
+                                    "Fun": {
+                                        "X": {
+                                            "NamePos": 2709,
+                                            "Name": "encoder",
+                                            "Obj": null
+                                        },
+                                        "Sel": {
+                                            "NamePos": 2717,
+                                            "Name": "Encode",
+                                            "Obj": null
+                                        }
+                                    },
+                                    "Lparen": 2723,
+                                    "Args": [
+                                        {
+                                            "NamePos": 2724,
+                                            "Name": "trees",
+                                            "Obj": null
+                                        }
+                                    ],
+                                    "Ellipsis": 0,
+                                    "Rparen": 2729
+                                }
+                            ]
+                        }
+                    ],
+                    "Rbrace": 2731
+                }
+            },
+            {
+                "Doc": null,
+                "Recv": null,
+                "Name": {
+                    "NamePos": 2739,
+                    "Name": "main",
+                    "Obj": null
+                },
+                "Type": {
+                    "Func": 2734,
+                    "TypeParams": null,
+                    "Params": {
+                        "Opening": 2743,
+                        "List": null,
+                        "Closing": 2744
+                    },
+                    "Results": null
+                },
+                "Body": {
+                    "Lbrace": 2746,
+                    "List": [
+                        {
+                            "If": 2749,
+                            "Init": {
+                                "Lhs": [
+                                    {
+                                        "NamePos": 2752,
+                                        "Name": "err",
+                                        "Obj": null
+                                    }
+                                ],
+                                "TokPos": 2756,
+                                "Tok": 47,
+                                "Rhs": [
+                                    {
+                                        "Fun": {
+                                            "NamePos": 2759,
+                                            "Name": "run",
+                                            "Obj": null
+                                        },
+                                        "Lparen": 2762,
+                                        "Args": [
+                                            {
+                                                "X": {
+                                                    "X": {
+                                                        "NamePos": 2763,
+                                                        "Name": "os",
+                                                        "Obj": null
+                                                    },
+                                                    "Sel": {
+                                                        "NamePos": 2766,
+                                                        "Name": "Args",
+                                                        "Obj": null
+                                                    }
+                                                },
+                                                "Lbrack": 2770,
+                                                "Low": {
+                                                    "ValuePos": 2771,
+                                                    "Kind": 5,
+                                                    "Value": "1"
+                                                },
+                                                "High": null,
+                                                "Max": null,
+                                                "Slice3": false,
+                                                "Rbrack": 2773
+                                            }
+                                        ],
+                                        "Ellipsis": 0,
+                                        "Rparen": 2774
+                                    }
+                                ]
+                            },
+                            "Cond": {
+                                "X": {
+                                    "NamePos": 2777,
+                                    "Name": "err",
+                                    "Obj": null
+                                },
+                                "OpPos": 2781,
+                                "Op": 44,
+                                "Y": {
+                                    "NamePos": 2784,
+                                    "Name": "nil",
+                                    "Obj": null
+                                }
+                            },
+                            "Body": {
+                                "Lbrace": 2788,
+                                "List": [
+                                    {
+                                        "X": {
+                                            "Fun": {
+                                                "X": {
+                                                    "NamePos": 2792,
+                                                    "Name": "fmt",
+                                                    "Obj": null
+                                                },
+                                                "Sel": {
+                                                    "NamePos": 2796,
+                                                    "Name": "Fprintln",
+                                                    "Obj": null
+                                                }
+                                            },
+                                            "Lparen": 2804,
+                                            "Args": [
+                                                {
+                                                    "X": {
+                                                        "NamePos": 2805,
+                                                        "Name": "os",
+                                                        "Obj": null
+                                                    },
+                                                    "Sel": {
+                                                        "NamePos": 2808,
+                                                        "Name": "Stderr",
+                                                        "Obj": null
+                                                    }
+                                                },
+                                                {
+                                                    "NamePos": 2816,
+                                                    "Name": "err",
+                                                    "Obj": null
+                                                }
+                                            ],
+                                            "Ellipsis": 0,
+                                            "Rparen": 2819
+                                        }
+                                    },
+                                    {
+                                        "X": {
+                                            "Fun": {
+                                                "X": {
+                                                    "NamePos": 2823,
+                                                    "Name": "os",
+                                                    "Obj": null
+                                                },
+                                                "Sel": {
+                                                    "NamePos": 2826,
+                                                    "Name": "Exit",
+                                                    "Obj": null
+                                                }
+                                            },
+                                            "Lparen": 2830,
+                                            "Args": [
+                                                {
+                                                    "ValuePos": 2831,
+                                                    "Kind": 5,
+                                                    "Value": "2"
+                                                }
+                                            ],
+                                            "Ellipsis": 0,
+                                            "Rparen": 2832
+                                        }
+                                    }
+                                ],
+                                "Rbrace": 2835
+                            },
+                            "Else": null
+                        }
+                    ],
+                    "Rbrace": 2837
+                }
+            }
+        ],
+        "FileStart": 1,
+        "FileEnd": 2839,
+        "Scope": null,
+        "Imports": [
+            {
+                "Doc": null,
+                "Name": null,
+                "Path": {
+                    "ValuePos": 25,
+                    "Kind": 9,
+                    "Value": "\"encoding/json\""
+                },
+                "Comment": null,
+                "EndPos": 0
+            },
+            {
+                "Doc": null,
+                "Name": null,
+                "Path": {
+                    "ValuePos": 42,
+                    "Kind": 9,
+                    "Value": "\"fmt\""
+                },
+                "Comment": null,
+                "EndPos": 0
+            },
+            {
+                "Doc": null,
+                "Name": null,
+                "Path": {
+                    "ValuePos": 49,
+                    "Kind": 9,
+                    "Value": "\"go/ast\""
+                },
+                "Comment": null,
+                "EndPos": 0
+            },
+            {
+                "Doc": null,
+                "Name": null,
+                "Path": {
+                    "ValuePos": 59,
+                    "Kind": 9,
+                    "Value": "\"go/parser\""
+                },
+                "Comment": null,
+                "EndPos": 0
+            },
+            {
+                "Doc": null,
+                "Name": null,
+                "Path": {
+                    "ValuePos": 72,
+                    "Kind": 9,
+                    "Value": "\"go/token\""
+                },
+                "Comment": null,
+                "EndPos": 0
+            },
+            {
+                "Doc": null,
+                "Name": null,
+                "Path": {
+                    "ValuePos": 84,
+                    "Kind": 9,
+                    "Value": "\"io/fs\""
+                },
+                "Comment": null,
+                "EndPos": 0
+            },
+            {
+                "Doc": null,
+                "Name": null,
+                "Path": {
+                    "ValuePos": 93,
+                    "Kind": 9,
+                    "Value": "\"os\""
+                },
+                "Comment": null,
+                "EndPos": 0
+            },
+            {
+                "Doc": null,
+                "Name": null,
+                "Path": {
+                    "ValuePos": 99,
+                    "Kind": 9,
+                    "Value": "\"path/filepath\""
+                },
+                "Comment": null,
+                "EndPos": 0
+            },
+            {
+                "Doc": null,
+                "Name": null,
+                "Path": {
+                    "ValuePos": 116,
+                    "Kind": 9,
+                    "Value": "\"slices\""
+                },
+                "Comment": null,
+                "EndPos": 0
+            }
+        ],
+        "Unresolved": null,
+        "Comments": null,
+        "GoVersion": ""
+    }
+}
